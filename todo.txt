@@ -1,0 +1,3 @@
+1. Projektstruktur planen
+2. Grundfunktionen planen
+3. Tests schreiben
