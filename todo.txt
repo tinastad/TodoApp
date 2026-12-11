@@ -1,3 +1,5 @@
 1. Projektstruktur planen
 2. Grundfunktionen planen
 3. Tests schreiben
+4. Tests durchführen
+5. Anpassungen vornehmen
