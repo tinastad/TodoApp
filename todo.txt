@@ -1,6 +1,8 @@
+Hoch:
 1. Projektstruktur planen
 2. Grundfunktionen planen
 3. Tests schreiben
-4. Tests durchführen
-5. Anpassungen vornehmen
-
+Mittel:
+1. Tests durchführen
+Niedrig:
+2. Anpassungen vornehmen
