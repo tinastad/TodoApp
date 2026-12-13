@@ -5,4 +5,4 @@ Hoch:
 Mittel:
 1. Tests durchführen
 Niedrig:
-2. Anpassungen vornehmenStakeholder identifizieren
+2. Anpassungen vornehmen- Stakeholder identifizieren
