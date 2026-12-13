@@ -2,6 +2,53 @@
 
 Einfache Beispielanwendung zur Übung von Git im Rahmen der Übung Software Engineering (WS 2026/27).
 
+## Szenario 1:
+- **Was ist der Unterschied zwischen Working Directory, Staging Area und Repository?**
+Das Working Directory ist das Arbeitsverzeichnis, in dem Dateien erstellt und bearbeitet werden. Die Staging Area ist der Bereich, in dem Änderungen für den nächsten Commit vorgemerkt werden. Das Repository speichert die Änderungen dauerhaft in Form von Commits.
+
+- **Warum müssen Dateien vor einem Commit mit git add vorgemerkt werden?**
+Mit git add entscheidet man, welche Änderungen in den nächsten Commit aufgenommen werden sollen. Dadurch kann man gezielt auswählen, welche Dateien und Änderungen gespeichert werden.
+
+- **Welche Informationen werden in einem Commit gespeichert?**
+Ein Commit speichert den Zustand der Dateien, eine eindeutige Commit-ID (Hash), den Namen des Autors, Datum und Uhrzeit, eine Commit-Nachricht sowie einen Verweis auf den oder die vorherigen Commits.
+
+## Szenario 2:
+- **Was zeigt git diff an?**
+git diff zeigt die Unterschiede zwischen dem aktuellen Working Directory und der Staging Area an. Dadurch erkennt man, welche Zeilen hinzugefügt, gelöscht oder verändert wurden.
+
+- **Worin unterscheiden sich git diff und git diff --staged?**
+git diff zeigt Änderungen, die noch nicht zur Staging Area hinzugefügt wurden. git diff --staged zeigt hingegen Änderungen, die bereits mit git add vorgemerkt wurden und beim nächsten Commit gespeichert werden sollen.
+
+- **Warum sind aussagekräftige Commit-Nachrichten wichtig?**
+Aussagekräftige Commit-Nachrichten helfen dabei, die Entwicklung eines Projekts nachzuvollziehen. Man erkennt schneller, welche Änderungen vorgenommen wurden, kann Fehler leichter finden und versteht die einzelnen Entwicklungsschritte besser.
+
+## Szenario 3:
+- **Was ist der Unterschied zwischen git restore und git restore --staged?**
+git restore <Datei> verwirft nicht vorgemerkte Änderungen im Working Directory und stellt den Inhalt aus der Staging Area wieder her. git restore --staged <Datei> entfernt vorgemerkte Änderungen aus der Staging Area, ohne die Änderungen in der Datei selbst zu löschen.
+
+- **Welche Änderungen gehen beim Wiederherstellen einer Datei verloren?**
+Beim Ausführen von git restore <Datei> gehen alle nicht vorgemerkten Änderungen verloren, die durch den vorherigen Stand überschrieben werden. Neu hinzugefügte Zeilen werden entfernt, gelöschte Zeilen wiederhergestellt und veränderte Zeilen auf ihren ursprünglichen Stand zurückgesetzt.
+
+## Szenario 4:
+- **Warum verwendet man Branches?**
+Branches ermöglichen es, neue Funktionen unabhängig von der Hauptversion zu entwickeln. Dadurch bleibt der Hauptbranch unverändert, während neue Funktionen entwickelt und getestet werden können.
+
+- **Was passiert mit den Dateien beim Wechsel zwischen Branches?**
+Beim Wechsel mit git switch passt Git die Dateien im Working Directory an den Stand des ausgewählten Branches an. Dadurch werden die Dateien und Änderungen des jeweiligen Branches angezeigt.
+
+- **Welche Vorteile bietet die Entwicklung neuer Funktionen in eigenen Branches?**
+Neue Funktionen können unabhängig entwickelt und getestet werden, ohne die Hauptversion zu beeinflussen. Außerdem können mehrere Entwickler gleichzeitig arbeiten, Fehler leichter gefunden und fertige Funktionen später gezielt zusammengeführt werden.
+
+## Szenario 5:
+- **Was passiert bei einem Merge?**
+Bei einem Merge werden die Änderungen eines Branches in einen anderen Branch übernommen. Beispielsweise werden mit git merge feature-priorities die Änderungen des Feature-Branches in den aktuell ausgecheckten Branch integriert.
+
+- **Was versteht man unter einem Fast-Forward-Merge?**
+Ein Fast-Forward-Merge entsteht, wenn der Zielbranch seit der Erstellung des Feature-Branches keine eigenen neuen Commits erhalten hat. Git verschiebt dabei lediglich den Zeiger des Zielbranches auf den neuesten Commit, ohne einen zusätzlichen Merge-Commit zu erstellen.
+
+- **Warum kann ein Branch nach einem erfolgreichen Merge gelöscht werden?**
+Nach einem erfolgreichen Merge sind die Änderungen des Feature-Branches bereits im Hauptbranch enthalten. Deshalb wird der Branch nicht mehr benötigt und kann mit git branch -d <Branch-Name> gelöscht werden. Die übernommenen Commits bleiben in der Versionsgeschichte erhalten.
+
 ## Szenario 6: Merge-Konflikt lösen
 
 - **Wann entsteht ein Merge-Konflikt?**  
